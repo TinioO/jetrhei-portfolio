@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jetrhei B. Rillo | The Grand Line of Engineering</title>
+  <meta name="description" content="Portfolio of Jetrhei B. Rillo, Fourth-Year BS Computer Engineering student at Holy Cross of Davao College.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="progress"></div>
+  <div class="orb o1"></div><div class="orb o2"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <!-- NAVIGATION -->
+  <header class="nav">
+    <a href="#home" class="logo">J.B. Rillo</a>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav id="menu">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+      <a href="#tour">Industry</a><a href="#learning">Learning</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+  <!-- CHAPTER 1: WELCOME -->
+  <section id="home" class="hero">
+    <span class="star" style="top:6%;left:75%"></span><span class="star" style="top:12%;left:90%;animation-delay:2s"></span><span class="star" style="top:4%;left:55%;animation-delay:4s"></span>
+    <span class="compass" aria-hidden="true">🧭</span>
+    <svg class="ship" viewBox="0 0 140 120" aria-hidden="true"><path d="M10 80H130L110 108H30Z" fill="#7d141c"/><rect x="68" y="10" width="4" height="72" fill="#d4a84b"/><path d="M72 14Q118 30 72 70Z" fill="#f3e9d2"/><path d="M68 18Q28 34 68 66Z" fill="#f3e9d2"/><circle cx="95" cy="42" r="6" fill="#b3202a"/><path d="M72 10L92 16L72 22Z" fill="#d4a84b"/></svg>
+    <svg class="waves" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true">
+      <path class="w1" d="M0 120 Q180 60 360 120 T720 120 T1080 120 T1440 120 V200 H0Z"/>
+      <path class="w2" d="M0 150 Q180 100 360 150 T720 150 T1080 150 T1440 150 V200 H0Z"/>
+    </svg>
+    <p class="kicker">Chapter One</p>
+    <div class="portrait" tabindex="0" aria-label="Hover or tap the photo for a surprise">
+      <svg class="hat" viewBox="0 0 120 70" aria-hidden="true"><ellipse cx="60" cy="48" rx="58" ry="16" fill="#e8c36a"/><path d="M22 46Q24 8 60 8Q96 8 98 46Q60 56 22 46Z" fill="#f0d27f"/><path d="M24 40Q60 52 96 40L97 32Q60 44 23 32Z" fill="#b3202a"/></svg>
+      <div class="frame">
+        <img src="assets/profile.jpg" alt="Portrait of Jetrhei B. Rillo"
+             onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'initials',textContent:'JR'}))">
+      </div>
+      <span class="bubble">Ready to set sail!</span>
+    </div>
+    <h1 class="type-title">WELCOME TO MY PORTFOLIO</h1>
+    <p class="sub">A journey through code, circuits, creativity, and continuous learning.</p>
+    <p class="roles">I build <span id="word"></span></p>
+    <a href="#about" class="btn primary">START MY JOURNEY</a>
+    <div class="scroll-hint" aria-hidden="true"></div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div>CODE ✦ CIRCUITS ✦ NETWORKS ✦ ROBOTICS ✦ MATHEMATICS ✦ CODE ✦ CIRCUITS ✦ NETWORKS ✦ ROBOTICS ✦ MATHEMATICS ✦ CODE ✦ CIRCUITS ✦ NETWORKS ✦ ROBOTICS ✦ MATHEMATICS ✦ CODE ✦ CIRCUITS ✦ NETWORKS ✦ ROBOTICS ✦ MATHEMATICS ✦ </div></div>
+
+  <!-- CHAPTER 2: WHO I AM -->
+  <section id="about">
+    <h2>Hi, I'm Jetrhei B. Rillo.</h2>
+    <div class="about-grid">
+      <div class="reveal">
+        <p>I am a fourth-year Computer Engineering student at Holy Cross of Davao College who treats the classroom as a starting point rather than a boundary. My coursework has moved between software and hardware: structured programming, digital logic, circuit analysis, networking principles, and engineering mathematics, each reinforced through laboratory work and hands-on prototyping.</p>
+        <p>My expertise is still developing, and I approach that honestly: by testing ideas, troubleshooting what fails, and learning from the result. Computer Engineering sits where hardware meets software, and I intend to contribute meaningfully on both sides of that line.</p>
+        <div class="stats">
+          <div><b class="num" data-to="6">0</b><span>Hands-on projects</span></div>
+          <div><b class="num" data-to="5">0</b><span>Industry visits</span></div>
+          <div><b class="num" data-to="3">0</b><span>Days of tour</span></div>
+          <div><b>4th</b><span>Year in BS CpE</span></div>
+        </div>
+      </div>
+      <div class="cards reveal">
+        <div class="info"><b>Education</b>BS Computer Engineering</div>
+        <div class="info"><b>School</b>Holy Cross of Davao College</div>
+        <div class="info"><b>Academic level</b>Fourth Year</div>
+        <div class="info"><b>Age</b>21 (born August 8, 2005)</div>
+        <div class="info"><b>Location</b>Poblacion, Malita, Davao Occidental, Philippines</div>
+        <div class="info"><b>Interests</b>Programming, Electronics, Networking, Robotics, Engineering Mathematics</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER 3: SKILLS -->
+  <section id="skills">
+    <h2>My Technical Interests and Skills</h2>
+    <div class="skill-grid">
+      <article class="skill reveal"><h3>🖥️ Programming and Software</h3><p class="blurb">Turning logic into working interfaces and systems.</p><ul><li>JavaScript fundamentals</li><li>HTML and CSS</li><li>Programming logic</li><li>Software development concepts</li><li>Front-end development</li><li>Back-end development concepts</li></ul></article>
+      <article class="skill reveal"><h3>🔌 Electronics and Hardware</h3><p class="blurb">Building circuits and learning why they behave as they do.</p><ul><li>Electronic circuit assembly</li><li>Breadboard prototyping</li><li>Amplifier circuits</li><li>Speaker assembly and experimentation</li><li>Microcontrollers</li><li>Arduino-based projects</li><li>Basic electronic troubleshooting</li><li>3D printing (seminar exposure)</li></ul></article>
+      <article class="skill reveal"><h3>📡 Networking and Communication</h3><p class="blurb">Understanding how devices find, trust, and talk to one another.</p><ul><li>Computer networking fundamentals</li><li>Network infrastructure concepts</li><li>Telecommunications</li><li>Networking equipment and communication systems</li><li>Curious about how devices communicate</li></ul></article>
+      <article class="skill reveal"><h3>📐 Engineering and Mathematics</h3><p class="blurb">The analytical foundation behind every design decision.</p><ul><li>Engineering mathematics</li><li>Logical reasoning</li><li>Mathematical problem-solving</li><li>Boolean algebra</li><li>Digital logic</li><li>Circuit analysis and design fundamentals</li></ul></article>
+    </div>
+  </section>
+
+  <!-- CHAPTER 4: PROJECTS -->
+  <section id="projects">
+    <h2>Projects and Hands-On Experience</h2>
+    <p class="lead">Each project pairs what I built with what it taught me. Tap a card to read the engineering reflection.</p>
+    <div class="project-grid" id="projectGrid"></div>
+  </section>
+
+  <!-- CHAPTER 5: INDUSTRY -->
+  <section id="tour">
+    <h2>Beyond the Classroom: Exploring the Industry</h2>
+    <p class="lead">Over three days, from November 25 to 27, our educational tour placed classroom theory beside industrial practice. Each stop revealed a different discipline of engineering.</p>
+    <ol class="timeline" id="timeline"></ol>
+  </section>
+
+  <!-- CHAPTER 6: LEARNING -->
+  <section id="learning">
+    <h2>The Journey Doesn't End Here.</h2>
+    <p class="lead">Engineering rewards curiosity more than certainty. I am not claiming mastery; I am building it deliberately, one project and one problem at a time.</p>
+    <ul class="goals">
+      <li>Deepening my programming through larger, better-structured projects</li>
+      <li>Studying networking and telecommunications beyond the fundamentals</li>
+      <li>Exploring robotics and automation as software-driven machines</li>
+      <li>Refining my circuit design and troubleshooting methods</li>
+      <li>Integrating hardware and software into complete working systems</li>
+      <li>Strengthening analytical problem-solving, one problem at a time</li>
+      <li>Preparing for professional practice and the engineering challenges ahead</li>
+    </ul>
+  </section>
+
+  <!-- CHAPTER 7: CONTACT -->
+  <section id="contact" class="closing">
+    <h2>I'M READY FOR THE NEXT CHALLENGE.</h2>
+    <p class="lead">Each project, laboratory, and company visit has sharpened how I think and work. I am still learning and still experimenting, and I am ready to apply what I have built to real engineering problems. I welcome opportunities for collaboration, mentorship, and practical experience.</p>
+    <ul class="details">
+      <li>📞 <a href="tel:+639852605362">0985 260 5362</a></li>
+      <li>📍 Poblacion, Malita, Davao Occidental</li>
+    </ul>
+    <div class="links">
+      <a class="btn primary" href="tel:+639852605362">Call me</a>
+      <a class="btn" href="https://www.linkedin.com/in/jetrhei-rillo-7b1923406/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/dashboard" target="_blank" rel="noopener">GitHub</a>
+      <!-- Add later: <a class="btn" href="mailto:YOUR-EMAIL">Email</a> and <a class="btn" href="assets/resume.pdf">Resume</a> -->
+    </div>
+  </section>
+  </main>
+
+  <footer>© <span id="year"></span> Jetrhei B. Rillo. Built with HTML, CSS, and JavaScript.</footer>
+  <button id="toTop" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
